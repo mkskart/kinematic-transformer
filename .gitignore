@@ -1,0 +1,40 @@
+# Claude / agent artifacts
+.claude/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Model weights / checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Generated data
+data/*.npy
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Build / packaging
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
